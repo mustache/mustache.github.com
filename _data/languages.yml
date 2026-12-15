@@ -30,7 +30,7 @@
 - name: CFEngine
   url:  https://github.com/cfengine/core
 - name: Go
-  url:  https://github.com/cbroglie/mustache
+  url:  https://github.com/itsmontoya/mustache
 - name: Lua
   url:  https://github.com/Olivine-Labs/lustache
 - name: ooc
